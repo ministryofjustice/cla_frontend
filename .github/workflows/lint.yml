@@ -38,7 +38,8 @@ on:
   pull_request:
     branches: ["**"]
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   lint:
